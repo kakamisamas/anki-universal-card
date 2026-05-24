@@ -1,0 +1,7 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test/original template files
+test.apkg
