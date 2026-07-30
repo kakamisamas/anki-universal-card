@@ -5,3 +5,14 @@ __pycache__/
 
 # Test/original template files
 test.apkg
+
+# Local agent/tool state
+.codegraph/
+task_plan.md
+findings.md
+progress.md
+
+# Local migration backups and ad-hoc source copies
+live_backup_*.json
+universal-card-migration-*.json
+*.bak-*

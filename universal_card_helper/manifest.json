@@ -1,9 +1,9 @@
 {
   "package": "universal_card_helper",
-  "name": "A-万用卡助手 (Universal Card Helper)",
-  "version": "1.0.0",
+  "name": "A/B 万用卡一次性迁移工具",
+  "version": "2.1.0",
   "author": "AI Assistant",
-  "description": "A-万用卡配套插件：自动为无 cloze 标记的笔记插入空 cloze，使问答题和 iRead 模式无需手动添加占位符。",
+  "description": "显式分析、备份并把旧 A-万用卡、问答题、填空题和 iRead 迁移到原生 A/B；不会自动修改笔记。",
   "homepage": "",
   "mod": 1700000000,
   "min_point_version": 50
